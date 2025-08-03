@@ -24,6 +24,8 @@ A professional quantitative portfolio construction application that uses advance
 
 The Intelligent Portfolio Builder is a sophisticated quantitative finance application that constructs optimal investment portfolios using advanced mathematical optimization techniques. It's designed for institutional-grade portfolio management with comprehensive risk controls and professional-grade analytics.
 
+<img width="1421" height="781" alt="Screenshot 2025-08-04 at 12 35 29 AM" src="https://github.com/user-attachments/assets/dad75e09-f501-4e41-97c6-d01310966ce4" />
+
 ### What This Application Does
 
 - **Portfolio Optimization**: Uses mathematical algorithms to find the best asset allocation
